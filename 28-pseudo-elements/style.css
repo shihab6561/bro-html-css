@@ -1,0 +1,40 @@
+h1::first-letter{
+    font-size: 2em;
+    font-style: italic;
+}
+p::first-line{
+    background-color: cadetblue;
+}
+p::selection{
+    color: rgb(34, 211, 10);
+    background-color: black;
+}
+#fruits li::before{
+    content: "2713";
+}
+
+#apple::after{
+    content: " apple";
+}
+
+#orange::after{
+    content: " orange";
+}
+
+#banana::after{
+    content: " banana";
+}
+
+#fruits li::marker{
+    content: "abc";
+    color: green;
+    font-size: 2em;
+}
+
+/* Pseudo-element	কাজ
+::before	এলিমেন্টের আগে কনটেন্ট যোগ করে
+::after	এলিমেন্টের পরে কনটেন্ট যোগ করে
+::first-line	টেক্সটের প্রথম লাইন স্টাইল করে
+::first-letter	টেক্সটের প্রথম অক্ষর স্টাইল করে
+::selection	ইউজার যখন টেক্সট সিলেক্ট করে তখন স্টাইল করে
+::marker	লিস্ট আইটেমের মার্কার (•, 1., ➤) স্টাইল করে */

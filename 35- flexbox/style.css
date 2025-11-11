@@ -1,0 +1,31 @@
+.container{
+    display: flex;
+    /* flex-direction: column-reverse; */
+    justify-content: space-around;
+    height: 90vh;
+    border: 10px solid black;
+    align-items: center;
+}
+
+
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+}
+#box1{
+    background-color: rgb(96, 33, 154);
+    
+}
+#box2{
+    background-color: rgb(16, 185, 18);
+    order: 1;
+}
+#box3{
+    background-color: rgb(192, 21, 21);
+}
+#box4{
+    background-color: rgb(29, 101, 188);
+}

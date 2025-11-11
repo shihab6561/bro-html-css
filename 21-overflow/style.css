@@ -1,0 +1,10 @@
+div{
+    border: 2px solid;
+    height: 75px;
+    overflow: auto;
+    
+}
+/* visible	অতিরিক্ত কনটেন্ট container-এর বাইরে বের হয়
+hidden	অতিরিক্ত অংশ লুকায়
+scroll	scrollbar সবসময় দেখায়
+auto	scrollbar দরকার হলে দেখায়,না হলে না দেখায় */

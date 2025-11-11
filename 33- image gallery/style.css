@@ -1,0 +1,19 @@
+.gallery{
+    display: inline-block;
+    /* কিন্তু block-এর মতো width এবং height পরিবর্তন করা যায়। */
+    border: 2px solid tomato;
+    margin: 5px;
+    width: 200px;
+}
+.gallery .description{
+    padding: 10px;
+    text-align: center;
+}
+.description:hover{
+    border: 2px solid rgb(234, 41, 7);
+}
+.gallery img{
+    width: 100%;
+    height: auto;
+
+}

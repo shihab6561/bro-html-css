@@ -1,0 +1,13 @@
+#container{
+    border: 2px solid;
+}
+#container + p{
+    background-color: chocolate;
+}
+
+/*  Combinators = সিলেক্টরগুলোর মাঝে সংযোগ তৈরি করে সম্পর্ক দেখায়
+যেমন: "parent → child", "adjacent", "sibling" ইত্যাদি */
+/* descending
+> = child
+~ = general sibling
++ = adjacent sibling */

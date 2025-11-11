@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+    /* এটা CSS-এর একটি প্রপার্টি যা বলে দেয় width আর height কিভাবে গণনা হবে। */
+}
+
+
+body{
+    margin: 0px;
+}
+
+header{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 25px;
+}
+.navbar{
+    background-color: hwb(180 0% 0%);
+    height: 50px;
+}
+aside{
+    width: 20%;
+    float: left;
+    padding: 10px;
+}
+section{
+    width: 40%;
+    /* 40% (Percentage)
+
+% = শতাংশ
+
+মাপ প্যারেন্ট এলিমেন্টের আকারের ওপর নির্ভর করে
+
+ব্রাউজার উইন্ডো বা প্যারেন্ট ছোট–বড় হলে, মাপও বদলাবে */
+    float: left;
+    padding: 10px;
+}
+article{
+    width: 40%;
+    float: left;
+    /* loat হলো CSS-এর একটি প্রপার্টি, যা কোনো HTML এলিমেন্টকে তার কন্টেইনারের ভেতরে বামে (left) বা ডানে (right) সরিয়ে দেয়, আর বাকি কনটেন্ট সেই ফ্লোট করা এলিমেন্টের চারপাশে চলে আসে। */
+    padding: 10px;
+}
+footer{
+    display: block;
+    clear: both;
+    /* যদি পেজের উপরের দিকে কোনো float করা element থাকে (যেমন float: left বা float: right দিয়ে সাজানো), তাহলে clear: both; দিলে footer সেই ফ্লোট করা এলিমেন্টের নিচে নেমে আসে। */
+    background-color: blueviolet;
+    text-align: center;
+    padding: 15px;
+
+}
+
+/* @media screen and (max-width: 600px) {
+    aside,section,article{
+        width: 100px;
+    }
+    
+} */
+
+/* মোবাইলের জন্য */
+@media (max-width: 600px) {
+  body {
+    background-color: rgb(2, 226, 62);
+  }
+}
+
+/* ডেস্কটপের জন্য */
+@media (min-width: 601px) {
+  body {
+    background-color: rgb(242, 3, 3);
+  }
+}

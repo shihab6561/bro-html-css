@@ -1,0 +1,59 @@
+a:link{
+    color: red
+}
+a:hover{
+    color: blue;
+    font-size: 1.1em;
+}
+a:active{
+    color: brown;
+     font-size: 1.1em;
+}
+a:visited{
+    /* যেসব লিঙ্কে ইউজার আগে ক্লিক করেছে (ভিজিট করেছে) */
+    color: rgb(226, 222, 201);
+}
+
+li:hover{
+    background-color: yellow;
+}
+li:not(:hover){
+    background-color: aqua;
+    /* এই কোডটা হলো একটি pseudo-class selector এর চমৎকার উদাহরণ। */
+    /* :not(:hover)	যেগুলোর উপর মাউস নেই, অর্থাৎ hover করা হয়নি */
+}
+
+/* li:nth-child(1){
+    background-color: blue;
+    যেটা parent-এর প্রথম child
+} */
+
+
+/* li:nth-child(3n){
+    background-color: blue;
+    প্রতিটি li যেটা তার parent-এর ৩, ৬, ৯, ১২... নম্বর child, সেটিকে টার্গেট করো।
+
+📌 সহজভাবে বললে: প্রতি ৩টি পরপর একটি li — তার ব্যাকগ্রাউন্ড হবে নীল (blue)
+} */
+
+
+li:nth-child(3n+2){
+    background-color: blue;
+    /* n	3n + 2	ফলাফল
+0	3×0 + 2	2
+1	3×1 + 2	5
+2	3×2 + 2	8
+3	3×3 + 2	11
+4	3×4 + 2	14
+5	3×5 + 2	17 */
+}
+
+
+#gretting p{
+    background-color: aqua;
+    padding: 10px;
+    display: none;
+}
+#gretting:hover p{
+    display: block;
+}

@@ -1,0 +1,21 @@
+body{
+    background-image: url(pic.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment:fixed;
+    /* background-attachment: fixed হলো CSS-এর একটি প্রপার্টি, যা বলে দেয় —
+background image স্ক্রল করবে না, বরং স্ক্রিনে স্থির থাকবে, আর content তার উপর দিয়ে স্ক্রল করবে। */
+    background-size: cover;
+    /* background-size: cover; হলো CSS-এর একটি প্রপার্টি, যা background image কে এমনভাবে স্কেল করে,
+যাতে তা পুরো এলিমেন্টের জায়গা ঢেকে (cover করে) — ছবির অনুপাত বজায় রেখে। */
+}
+.bac{
+    color: red;
+    font-size: 2em;
+    font-weight: bolder;
+}
+.bok{
+    color: black;
+    font-weight: bolder;
+    
+}

@@ -1,0 +1,23 @@
+/* text-shadow: 1px 1px 2px black;
+horizontal offset,vertical offset,blur radius,color */
+
+/* 1px → Horizontal	১ পিক্সেল ডানে ছায়া
+1px → Vertical	১ পিক্সেল নিচে ছায়া
+2px → Blur	২ পিক্সেল ঝাপসা
+red	ছায়ার রং লাল */
+
+/* -1px → Horizontal	১ পিক্সেল বামে ছায়া
+-1px → Vertical	১ পিক্সেল উপরে ছায়া
+2px → Blur	২ পিক্সেল ঝাপসা
+blue	ছায়ার রং নীল */
+
+h1{
+    text-shadow: 3px 3px 5px red,  -3px -3px 5px rgb(58, 224, 11);
+}
+
+#box1{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(212, 218, 224);
+    box-shadow: 3px 3px 5px;
+}

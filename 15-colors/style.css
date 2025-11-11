@@ -1,0 +1,15 @@
+body{
+    background-color:rgb(228, 222, 228);
+}
+#p1{
+    color: rgb(228, 62, 7);
+}
+#p2{
+    color:hsl(166, 88%, 45%);
+}
+#p3{
+    color: hwb(15 26% 31%);
+}
+#p4{
+    color: lch(64.45% 85.59 138.34 / 0.645);
+}

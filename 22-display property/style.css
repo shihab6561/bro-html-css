@@ -1,0 +1,21 @@
+div{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+span{
+    background-color: blue;
+     width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+/* block	এলিমেন্ট পুরো লাইনের জায়গা নেয় (যেমন: <div>, <p>)
+inline	এলিমেন্ট এক লাইনে বসে, width/height নেয় না (যেমন: <span>)
+inline-block	inline এর মতো বসে, কিন্তু width/height নেওয়া যায়
+none	এলিমেন্ট পুরোপুরি লুকায় (Hide)
+flex	এলিমেন্ট Flexbox layout তৈরি করে
+grid	এলিমেন্ট Grid layout তৈরি করে
+inline-flex	Flex + Inline (এক লাইনে থাকে)
+flow-root	Block formatting context তৈরি করে (float fix করার জন্য) */

@@ -1,0 +1,27 @@
+/* margin হলো CSS-এর একটি spacing property, যা একটি HTML element-এর বাইরের ফাঁকা জায়গা (space outside the element) নির্ধারণ করে।
+
+ */
+
+ body{
+    margin: 0px;
+    margin-top: 30px;
+ }
+
+ .box{
+    height: 250px;
+    width: 250px;
+    font-size: 5em;
+    border: 5px solid;
+    margin: auto;
+    
+    
+ }
+
+ #box1{
+   background-color: brown;
+  
+ }
+ #box2{
+   background-color: rgb(10, 226, 24);
+   
+ }

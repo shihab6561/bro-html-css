@@ -1,0 +1,88 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>This is page #2</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro debitis dolores culpa laborum officiis atque magnam non nihil provident. Nostrum, facere! Sint recusandae commodi modi, amet illum voluptatibus nostrum vero!</p>
+
+    <div class="pagination">
+        <a href="index.html"><</a>
+        <a href="index.html"class="active">1</a>
+        <a href="page2.html">2</a>
+        <a href="page3.html">3</a>
+        <a href="page4.html">4</a>
+        <a href="page5.html">5</a>
+        <a href="page2.html">></a>
+    </div>
+</body>
+</html> -->
+
+
+
+<!-- Pagination হলো বড় কন্টেন্ট বা ডেটাকে ছোট ছোট পেজে ভাগ করে দেখানোর একটি সিস্টেম।
+এটি সাধারণত ওয়েবসাইট, অ্যাপ, ব্লগ, সার্চ রেজাল্ট, বা ডেটা টেবিলে ব্যবহার হয়, যাতে ইউজার একবারে অনেক ডেটা না দেখে — বরং পেজ নম্বর বা Next/Previous বাটনে ক্লিক করে ধাপে ধাপে দেখতে পারে।
+
+ -->
+<!-- যেমন Google সার্চে "1, 2, 3... Next" বাটন দেখা যায়। -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pagination Example</title>
+<style>
+/* Pagination container */
+.pagination {
+  display: inline-block;
+}
+
+/* All pagination links */
+.pagination a {
+  color: black;
+  float: left;
+  padding: 8px 15px;
+  text-decoration: none;
+  border: 1px solid #ddd;
+  margin: 0 3px;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s;
+}
+
+/* Active page */
+.pagination a.active {
+  background-color: orange;
+  color: white;
+  border: 1px solid orange;
+}
+
+/* Hover effect for non-active links */
+.pagination a:hover:not(.active) {
+  background-color: blue;
+  color: white;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<h2>Pagination Demo</h2>
+
+<div class="pagination">
+  <a href="#">&laquo; Prev</a>
+  <a href="#">1</a>
+  <a href="#" class="active">2</a>
+  <a href="#">3</a>
+  <a href="#">4</a>
+  <a href="#">5</a>
+  <a href="#">Next &raquo;</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2em;
+    font-weight: bold;
+
+    /* em হলো CSS-এর একটি রিলেটিভ (relative) ইউনিট, যা একটি এলিমেন্টের নিজস্ব বা প্যারেন্টের font-size এর উপর ভিত্তি করে মাপ নেয়।
+
+ */
+
+    /*  2em = ২ গুণ font-size
+
+ যদি কোনো এলিমেন্টের font-size হয় 16px, তাহলে
+2em = 2 × 16px = 32px */
+
+/* 1em = বর্তমান element বা তার parent-এর font-size */
+}

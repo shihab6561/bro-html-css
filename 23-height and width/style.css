@@ -1,0 +1,10 @@
+.box{
+    border: 2px solid;
+    padding: 25px;
+    box-sizing: border-box;
+    height: auto;
+    width: 50%;
+    float: left;
+    /* float হলো CSS-এর একটি layout property, যা একটি এলিমেন্টকে তার container-এর বাম (left) বা ডান (right) পাশে সরিয়ে নেয়,
+এবং অন্যান্য এলিমেন্টগুলোকে তার চারপাশে মোড়ানো (wrap) করতে দেয়। */
+}

@@ -1,0 +1,17 @@
+/* .pagination{
+    text-align: center;
+}
+.pagination a{
+    text-decoration: none;
+    padding: 8px 15px;
+    color: black;
+}
+.pagination a.active{
+    background-color: green;
+    font-weight: bold;
+    border-radius: 10px;
+}
+.pagination a:hover:not(.active){
+    background-color: blue;
+    border-radius: 10px;
+} */
